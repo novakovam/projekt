@@ -30,6 +30,7 @@ void ulozDoPameti(double hodnota)
 
     printf("Volba: ");
     scanf_s(" %c", &volba,1);
+    while (getchar() != '\n');
 
     if (volba == 'N' || volba == 'n')
         return;
